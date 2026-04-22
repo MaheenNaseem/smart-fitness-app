@@ -1,5 +1,5 @@
 import React from "react";
-import { Modal, Text, TouchableOpacity, View } from "react-native";
+import { Image, Modal, Text, TouchableOpacity, View } from "react-native";
 import styles from "../app/style";
 
 export default function DetailsModal({ visible, onClose, exercise }) {
@@ -11,7 +11,17 @@ export default function DetailsModal({ visible, onClose, exercise }) {
             <TouchableOpacity onPress={onClose}>
               <Text style={styles.modalCross}>✕</Text>
             </TouchableOpacity>
+            <Image
+              source={{ uri: exercise?.image }}
+              style={{
+                width: "100%",
+                height: 200,
+                borderRadius: 10,
+                marginVertical: 10,
+              }}
+            />
             <Text style={styles.modalHeading}>{exercise?.title}</Text>
+            <Text style={styles.content}>{exercise?.description}</Text>
           </View>
         </View>
       </View>

@@ -37,6 +37,7 @@ const styles = StyleSheet.create({
     marginVertical: 8,
     marginHorizontal: 16,
     borderRadius: 12,
+    alignItems: "center",
   },
   input: {
     marginVertical: 8,
@@ -44,12 +45,13 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderRadius: 12,
     padding: 20,
+    textAlign: "center",
   },
   content: {
     fontSize: 18,
     color: "#000000",
     paddingHorizontal: 20,
-    padddingVertical: 10,
+    paddingVertical: 10,
   },
   button: {
     backgroundColor: "#e63946",
@@ -84,10 +86,28 @@ const styles = StyleSheet.create({
   modalText: {
     marginBottom: 10,
     fontSize: 16,
+    textAlign: "left",
   },
   modalCross: {
     textAlign: "right",
     fontSize: 22,
+  },
+  quoteText: {
+    fontSize: 16,
+    fontStyle: "italic",
+    textAlign: "center",
+  },
+
+  quoteAuthor: {
+    textAlign: "right",
+    marginTop: 5,
+    fontWeight: "600",
+  },
+
+  toggleButtonStyle: {
+    width: 20,
+    height: 20,
+    borderRadius: 4,
   },
 });
 
