@@ -46,11 +46,7 @@ SmartFitnessApp/
 │
 │
 └── context/
-    └── exercise.js           # Context API (state management)
-
-
- 
-
+    └── exercise.js           # Context API (state management) 
 ```
 
 ---
