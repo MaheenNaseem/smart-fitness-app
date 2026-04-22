@@ -31,14 +31,25 @@ This app helps users view a list of exercises and see basic details by selecting
 SmartFitnessApp/
 │
 ├── app/
-│   └── (tabs)/
-│       ├── index.jsx        # Home screen (Exercise list)
-│       └── add_exercise.jsx # Add exercise screen (optional)
+│   │
+│   ├── (tabs)/
+│   │   ├── _layout.jsx        # Tab navigation layout
+│   │   ├── index.jsx          # Home screen (quotes + exercises)
+│   │   └── add_exercise.jsx   # Add exercise screen
+│   │
+│   ├── _layout.jsx            # Root stack layout (Expo Router)
+│   └── style.jsx              # Global styles
+│
 │
 ├── components/
-│   └── style.js             # App styling
+│   └── detail_modal.jsx       # Exercise detail modal
 │
-└── App entry handled by Expo Router
+│
+└── context/
+    └── exercise.js           # Context API (state management)
+
+
+ 
 
 ```
 
