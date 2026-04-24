@@ -1,17 +1,17 @@
-# 🏋️ Smart Fitness App
+# Smart Fitness App
 
 A simple mobile fitness tracking application built using **React Native (Expo)**.  
 This app helps users view a list of exercises and see basic details by selecting them.
 
 ---
 
-## 📱 Features
+## Features
 
-- 📋 Display list of daily exercises
-- 👆 Tap on an exercise to view details
-- 🧠 Dynamic state handling using React Hooks
-- 🎨 Clean and simple UI design
-- ⚡ Built using Expo for fast development
+- Display list of daily exercises
+- Tap on an exercise to view details
+- Dynamic state handling using React Hooks
+- Clean and simple UI design
+- Built using Expo for fast development
 
 ---
 
@@ -20,11 +20,11 @@ This app helps users view a list of exercises and see basic details by selecting
 - React Native
 - Expo
 - JavaScript (ES6)
-- React Hooks (useState)
+- React Hooks (useState, useEffect, useContext)
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 
@@ -46,17 +46,17 @@ SmartFitnessApp/
 │
 │
 └── context/
-    └── exercise.js           # Context API (state management) 
+    └── exercise.js           # Context (state management)
 ```
 
 ---
 
-## 🚀 How to Run the Project
+## How to Run the Project
 
 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/smart-fitness-app.git
+git clone https://github.com/MaheenNaseem/smart-fitness-app.git
 ```
 
 2. Install dependencies
@@ -71,6 +71,6 @@ npm install
 npx expo start
 ```
 
-## 👨‍🎓 Author
+## Author
 
 Developed as a university assignment project for Mobile App Development (MAD).
